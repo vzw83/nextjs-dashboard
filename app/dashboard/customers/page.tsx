@@ -2,7 +2,7 @@
  const Page = () => {
   return (
     <p>
-      Dashboard Page
+      Customers Page
     </p>
   );
 };
